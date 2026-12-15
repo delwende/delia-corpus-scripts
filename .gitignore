@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+*.log
+
+# This repository is public: it holds code only. Never commit what the scripts produce.
+data/
+corpus/
+inventory/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.webm
+*.csv
+*.jsonl
+*.parquet
+*.pdf
